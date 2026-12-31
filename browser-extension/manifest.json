@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "MindTether Video Monitor",
+  "version": "1.0.0",
+  "description": "将视频播放状态实时发送到 MindTether 桌面程序",
+  "permissions": ["scripting", "tabs", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

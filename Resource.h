@@ -31,3 +31,16 @@
 #define IDD_SETTINGS_DIALOG         200
 #define IDC_EDIT_RESTTIME           201
 #define IDC_EDIT_RINGCOUNT          202
+#define IDD_VIEWDATA_DIALOG         203
+#define ID_BTN_EDITMODE             301
+#define ID_BTN_RESET                302
+#define ID_BTN_ADDNEW               303
+#define ID_BTN_QUIZ                 1006
+#define IDD_QUIZ_DIALOG             204
+#define IDC_EDIT_QUIZ_SUBJECT       205
+#define IDC_EDIT_QUIZ_SCORE         206
+#define IDD_ANALYZE_DIALOG   221
+#define IDC_ANALYZE_CHART    5001
+#define IDC_ANALYZE_LIST     5002
+#define ID_BTN_ANALYZE   1007
+#define IDC_QUIZ_TIMER          1010
