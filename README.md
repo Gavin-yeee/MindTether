@@ -1,4 +1,4 @@
-# MindTether
+# MindTether(学迹)
 
 > See how you study, not just how much you watched.  
 > 看见学习的过程，而不只是视频的进度。
