@@ -11,7 +11,7 @@ MindTether 是一款面向 Edge 网课学习者的本地 Windows 学习监督工
 
 ## ✨ 功能特性
 
-- **双源行为采集**：Windows Core Audio 读取 Edge 的音频会话；Edge 扩展监听 `<video>` 的播放、暂停、快进、回退、结束等事件
+- **双源行为采集**：Windows Core Audio 读取 Edge 的音频会话；Edge 扩展监听视频的播放、暂停、快进、回退、结束等事件
 - **四状态自动判定**：Study（学习）、Think（思考）、Rest（休息）、Quiz（刷题）
 - **暂停防抖**：暂停不超过 3 秒视为误触，不单独记录
 - **学习日志**：状态切换时自动写入 `study_log.csv`，记录起止时间、持续秒数、快进/回退次数等 15 个字段
